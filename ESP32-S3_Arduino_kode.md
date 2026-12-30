@@ -1,6 +1,6 @@
 # Arduino-kode til ESP32-S3 med DHT11, Wi-Fi og RGB-LED
 
-Dette program forbinder ESP32-S3 til Wi-Fi, sender temperatur og luftfugtighed fra DHT11 til en Node.js-server og henter RGB-farven fra serveren for at styre den interne LED.
+Dette program forbinder ESP32-S3 til Wi-Fi, sender temperatur og luftfugtighed fra DHT11 til en Node.js-server og henter RGB-farven fra serveren for at styre den interne LED
 
 ## Opsætning
 
