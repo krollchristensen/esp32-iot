@@ -3,7 +3,7 @@
 #include <HTTPClient.h>
 #include <DHT.h>
 
-// Wi-Fi
+// Wi-Fi.
 const char* ssid = "skriv her";
 const char* password = "skriv her";
 
